@@ -1,0 +1,261 @@
+{
+	"joints": {
+		"root_control": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"root": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+
+
+		"neck01": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"neck01": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"neck02": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"neck02": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"neck03": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"neck03": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+
+
+		"spine01": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine01": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"spine02": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine02": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"spine03": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine03": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"spine04": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine04": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+		"spine05": {
+			"limit_o": [-30.0, 30.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine05": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 1, "y": 0, "z": 0}
+				}
+			}
+		},
+
+
+
+
+
+
+		"clavicle.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+					"clavicle.L": {
+							"influence_o": 1.0,
+							"influence_s": 0.2,
+							"hinge_axis": {"x": -1, "y": 0, "z": 0},
+							"twist_axis": {"x": 0, "y": 1, "z": 0}
+					}
+			}
+		},
+
+		"shoulder01.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"shoulder01.L": {
+					"influence_o": 1.0,
+					"influence_s": 0.2,
+					"hinge_axis": {"x": -1, "y": 0, "z": 0},
+					"twist_axis": {"x": 0, "y": 1, "z": 0}
+				}
+			}
+		},
+
+
+
+
+
+
+		"upperarm01.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"upperarm01.L": {
+					"influence_o": 1.0,
+					"influence_s": 0.2,
+					"hinge_axis": {"x": -1, "y": 0, "z": 0},
+					"twist_axis": {"x": 0, "y": 1, "z": 0}
+				}
+			}
+		},
+		"upperarm02.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"upperarm02.L": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 0, "y": 0, "z": 1}
+				}
+			}
+		},
+
+
+
+
+
+		"lowerarm01.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"lowerarm01.L": {
+					"influence_o": 1.0,
+					"influence_s": 0.2,
+					"hinge_axis": {"x": -1, "y": 0, "z": 0},
+					"twist_axis": {"x": 0, "y": 1, "z": 0}
+				}
+			}
+		},
+		"lowerarm02.L": {
+			"limit_o": [-360.0, 360.0],
+			"limit_s": [-360.0, 360.0],
+			"bones": {
+				"lowerarm02.L": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 1, "z": 0},
+					"twist_axis": {"x": 0, "y": 0, "z": 1}
+				}
+			}
+		},
+
+
+
+
+
+
+
+
+
+
+
+		"waist": {
+			"limit_o": [-30.0, 90.0],
+			"limit_s": [-45.0, 45.0],
+			"bones": {
+				"spine03": {
+					"influence_o": 1.0,
+					"influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 0, "z": -1},
+					"twist_axis": {"x": 0, "y": -1, "z": 0}
+				}
+			}
+		},
+		"chest": {
+			"limit_o": [-15.0, 40.0],
+			"limit_s": [-30.0, 30.0],
+			"bones": {
+				"spine02": {
+					"influence_o": 1.0, "influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 0, "z": -1},
+					"twist_axis": {"x": 0, "y": -1, "z": 0}
+				}
+			}
+		},
+		"neck_base": {
+			"limit_o": [-20.0, 30.0],
+			"limit_s": [-60.0, 60.0],
+			"bones": {
+				"spine01": {
+					"influence_o": 1.0, "influence_s": 1.0,
+					"hinge_axis": {"x": 0, "y": 0, "z": -1},
+					"twist_axis": {"x": 0, "y": -1, "z": 0}
+				}
+			}
+		}
+
+
+
+
+
+
+
+
+
+
+	}
+}

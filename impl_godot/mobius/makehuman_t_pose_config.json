@@ -1,0 +1,77 @@
+{
+	"model_type": "MakeHuman_Standard_T_Pose_V1",
+	"comment": "Normalization Rule: |V| <= 180, |S| < 180. Path Optimized.",
+	"pose_library": {
+		"straight_up_optimal": {
+			"description": "效果最好的上直臂 (由原 -240, 120 轉化)",
+			"v_target": 150.0,
+			"s_target": 90.0,
+			"bones": {
+				"upperarm01.L": {"v": 120.0, "s": 120.0},
+				"upperarm02.L": {"v": 0.0, "s": -30.0},
+				"lowerarm01.L": {"v": -30.0, "s": 90.0},
+				"clavicle.L":   {"v": 30.0, "s": 0.0},
+				"shoulder01.L": {"v": -60.0, "s": 120.0}
+			},
+			"extension": 1.1
+		},
+		"back_reach_low": {
+			"description": "比較正常的後下直臂",
+			"v_target": -30.0,
+			"s_target": -30.0,
+			"bones": {
+				"upperarm01.L": {"v": -30.0, "s": -30.0},
+				"upperarm02.L": {"v": 30.0, "s": 0.0},
+				"lowerarm01.L": {"v": -30.0, "s": 90.0},
+				"clavicle.L":   {"v": 30.0, "s": -120.0},
+				"shoulder01.L": {"v": -60.0, "s": 150.0}
+			},
+			"extension": 0.8
+		},
+		"front_hand_reach": {
+			"description": "比較正常的前上直臂 (探手位)",
+			"v_target": 120.0,
+			"s_target": -30.0,
+			"bones": {
+				"upperarm01.L": {"v": 120.0, "s": -30.0},
+				"upperarm02.L": {"v": 30.0, "s": 0.0},
+				"lowerarm01.L": {"v": -30.0, "s": 90.0},
+				"clavicle.L":   {"v": 30.0, "s": -120.0},
+				"shoulder01.L": {"v": -60.0, "s": 150.0}
+			},
+			"extension": 1.1
+		},
+		"lateral_horizontal_left": {
+			"description": "向左橫臂 (側平舉)",
+			"v_target": 0.0,
+			"s_target": 60.0,
+			"bones": {
+				"upperarm01.L": {"v": 0.0, "s": 60.0},
+				"upperarm02.L": {"v": -30.0, "s": 0.0},
+				"lowerarm01.L": {"v": -30.0, "s": 90.0},
+				"clavicle.L":   {"v": -30.0, "s": -90.0},
+				"shoulder01.L": {"v": 30.0, "s": -180.0}
+			},
+			"extension": 1.0
+		},
+		"oblique_up_left": {
+			"description": "斜上左立臂 (優化後的肌肉感)",
+			"v_target": 60.0,
+			"s_target": 60.0,
+			"bones": {
+				"upperarm01.L": {"v": 60.0, "s": 60.0},
+				"upperarm02.L": {"v": -30.0, "s": 0.0},
+				"lowerarm01.L": {"v": -30.0, "s": 90.0},
+				"clavicle.L":   {"v": -30.0, "s": -90.0},
+				"shoulder01.L": {"v": 30.0, "s": -180.0}
+			},
+			"extension": 1.0
+		},
+		"scapula_back_support": {
+			"description": "單獨肩胛骨後方支撐 (你測得最正常的 150 度路徑)",
+			"bones": {
+				"shoulder01.L": {"v": -60.0, "s": 150.0}
+			}
+		}
+	}
+}

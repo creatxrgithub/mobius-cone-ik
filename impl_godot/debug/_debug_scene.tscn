@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://bdlsjftae1toa"]
+
+[ext_resource type="Script" uid="uid://3g57bs86uwvg" path="res://debug/_debug_scene.gd" id="1_dbiit"]
+
+[node name="DebugScene" type="Node3D" unique_id=2031623446]
+script = ExtResource("1_dbiit")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=134147499]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2113314000]
+
+[node name="CameraMain" type="Camera3D" parent="." unique_id=1982365112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 2)
+fov = 60.0
+
+[node name="DebugCanvas" type="CanvasLayer" parent="." unique_id=782004875]
+
+[node name="Control" type="Control" parent="DebugCanvas" unique_id=95525665]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopLeft" type="SubViewportContainer" parent="DebugCanvas/Control" unique_id=2118830396]
+layout_mode = 1
+offset_right = 200.0
+offset_bottom = 200.0
+
+[node name="SubViewport" type="SubViewport" parent="DebugCanvas/Control/TopLeft" unique_id=1224115988]
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Cam_LF" type="Camera3D" parent="DebugCanvas/Control/TopLeft/SubViewport" unique_id=1062980800]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 2, 1.5, 2)
+fov = 45.0
+
+[node name="ReferenceRect" type="ReferenceRect" parent="DebugCanvas/Control/TopLeft/SubViewport" unique_id=435773436]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+border_width = 3.0
+editor_only = false
+
+[node name="TopRight" type="SubViewportContainer" parent="DebugCanvas/Control" unique_id=230197410]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -300.0
+offset_bottom = 300.0
+grow_horizontal = 0
+
+[node name="SubViewport" type="SubViewport" parent="DebugCanvas/Control/TopRight" unique_id=417328107]
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Cam_RF" type="Camera3D" parent="DebugCanvas/Control/TopRight/SubViewport" unique_id=847611074]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -2, 1.5, 2)
+fov = 45.0
+
+[node name="ReferenceRect" type="ReferenceRect" parent="DebugCanvas/Control/TopRight/SubViewport" unique_id=1326540948]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+border_width = 3.0
+editor_only = false
+
+[node name="BottomLeft" type="SubViewportContainer" parent="DebugCanvas/Control" unique_id=1861726177]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -200.0
+offset_right = 200.0
+grow_vertical = 0
+
+[node name="SubViewport" type="SubViewport" parent="DebugCanvas/Control/BottomLeft" unique_id=1753303202]
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Cam_LB" type="Camera3D" parent="DebugCanvas/Control/BottomLeft/SubViewport" unique_id=556421645]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 2, 1.5, -2)
+fov = 45.0
+
+[node name="ReferenceRect" type="ReferenceRect" parent="DebugCanvas/Control/BottomLeft/SubViewport" unique_id=682706096]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+border_color = Color(0, 1, 0, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="BottomRight" type="SubViewportContainer" parent="DebugCanvas/Control" unique_id=1850181675]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -300.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="SubViewport" type="SubViewport" parent="DebugCanvas/Control/BottomRight" unique_id=921300040]
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Cam_RB" type="Camera3D" parent="DebugCanvas/Control/BottomRight/SubViewport" unique_id=1921140668]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, -2, 1.5, -2)
+fov = 45.0
+
+[node name="ReferenceRect" type="ReferenceRect" parent="DebugCanvas/Control/BottomRight/SubViewport" unique_id=697521024]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+border_color = Color(0, 1, 0, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="LightBack" type="DirectionalLight3D" parent="." unique_id=1709251513]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -5)
+light_energy = 0.8

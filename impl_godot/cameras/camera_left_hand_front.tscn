@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://mj3kx8ik5oaj"]
+
+[node name="CameraLeftHandFront" type="Camera3D" unique_id=1988483993]
+transform = Transform3D(0.7766656, -0.55654144, -0.29504615, 0.5921309, 0.8048195, 0.0405777, 0.21487574, -0.20622125, 0.95462096, 0, 0, 0)

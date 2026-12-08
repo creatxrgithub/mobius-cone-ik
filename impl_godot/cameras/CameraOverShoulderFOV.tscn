@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cusssfs4vr1m7"]
+
+[ext_resource type="Script" uid="uid://dmotjidsnt5ut" path="res://cameras/camera_over_shoulder_fov.gd" id="1_c6hr2"]
+
+[node name="OverShoulderFOVCamera" type="Camera3D" unique_id=2088538400]
+transform = Transform3D(0.9659258, -0.06698729, 0.24999999, 0, 0.9659257, 0.258819, -0.25881904, -0.24999997, 0.9330126, 0, 0, 0)
+script = ExtResource("1_c6hr2")

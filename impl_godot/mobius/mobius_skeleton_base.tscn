@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dpke8srod6acv"]
+
+[ext_resource type="PackedScene" uid="uid://cdfrlw8h2vqeg" path="res://assets/models/human_base.glb" id="1_ymm6y"]
+[ext_resource type="Script" uid="uid://ce7t8ec82jjcy" path="res://debug/_skel_debug_panel.gd" id="2_oow00"]
+[ext_resource type="PackedScene" uid="uid://bdlsjftae1toa" path="res://debug/_debug_scene.tscn" id="3_f1gjh"]
+[ext_resource type="Script" uid="uid://kt0cvu312sb0" path="res://debug/demo.gd" id="6_73vdb"]
+
+[node name="Human" unique_id=1096876975 instance=ExtResource("1_ymm6y")]
+
+[node name="BoneOffsetManager" type="Node" parent="base/Skeleton3D" parent_id_path=PackedInt32Array(2128633481) index="2" unique_id=1363613777]
+
+[node name="dev" type="Node" parent="base/Skeleton3D" parent_id_path=PackedInt32Array(2128633481) index="3" unique_id=6420928]
+
+[node name="debug_panel" type="CanvasLayer" parent="base/Skeleton3D" parent_id_path=PackedInt32Array(2128633481) index="4" unique_id=1785520309]
+script = ExtResource("2_oow00")
+
+[node name="demo" type="Node" parent="base/Skeleton3D" parent_id_path=PackedInt32Array(2128633481) index="5" unique_id=1495381784]
+script = ExtResource("6_73vdb")
+
+[node name="draw" type="Node3D" parent="base/Skeleton3D" parent_id_path=PackedInt32Array(2128633481) index="6" unique_id=1614953547]
+
+[node name="Node3D" type="Node3D" parent="base" parent_id_path=PackedInt32Array(409097439) index="1" unique_id=1586368931]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="base/Node3D" index="0" unique_id=742018389]
+
+[node name="DebugScene" parent="." index="1" unique_id=2031623446 instance=ExtResource("3_f1gjh")]
